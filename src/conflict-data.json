@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T18:52:02.357Z",
+    "lastUpdated": "2026-12-15T01:04:51.151Z",
     "source": "Wikipedia (List of ongoing armed conflicts)",
     "minFatalities": 1000,
     "entries": 25,
@@ -203,7 +203,7 @@
       "lat": 5.15,
       "lng": 46.2,
       "parties": [],
-      "fatalities": "7.3K+",
+      "fatalities": "7.4K+",
       "displaced": null,
       "status": "ongoing",
       "type": "intrastate",
@@ -233,7 +233,7 @@
       "lat": 33.94,
       "lng": 67.71,
       "parties": [],
-      "fatalities": "6.3K+",
+      "fatalities": "6.4K+",
       "displaced": null,
       "status": "ongoing",
       "type": "intrastate",
@@ -251,7 +251,7 @@
         "Ukraine",
         "Russia"
       ],
-      "fatalities": "53K+",
+      "fatalities": "55K+",
       "displaced": "6,500,000+",
       "status": "ongoing",
       "type": "interstate",
@@ -281,7 +281,7 @@
       "lat": -1.83,
       "lng": -78.18,
       "parties": [],
-      "fatalities": "3.4K+",
+      "fatalities": "3.5K+",
       "displaced": null,
       "status": "ongoing",
       "type": "intrastate",
@@ -296,11 +296,11 @@
       "lat": 18.97,
       "lng": -72.29,
       "parties": [],
-      "fatalities": "3.3K+",
+      "fatalities": "3.4K+",
       "displaced": null,
       "status": "ongoing",
       "type": "intrastate",
-      "source": "https://en.wikipedia.org/wiki/Haitian_crisis_(2018%E2%80%93present)",
+      "source": "https://en.wikipedia.org/wiki/Haitian_crisis",
       "_auto": true
     },
     {
@@ -316,6 +316,36 @@
       "status": "ongoing",
       "type": "intrastate",
       "source": "https://en.wikipedia.org/wiki/War_in_the_Sahel",
+      "_auto": true
+    },
+    {
+      "id": "insurgencies-in-pakistan",
+      "name": "Insurgencies in Pakistan",
+      "start": "1948-01-01",
+      "region": "Asia",
+      "lat": null,
+      "lng": null,
+      "parties": [],
+      "fatalities": "2.2K+",
+      "displaced": null,
+      "status": "ongoing",
+      "type": "intrastate",
+      "source": "https://en.wikipedia.org/wiki/Terrorism_in_Pakistan",
+      "_auto": true
+    },
+    {
+      "id": "colombian-conflict",
+      "name": "Colombian conflict",
+      "start": "1964-01-01",
+      "region": "Americas",
+      "lat": 4.57,
+      "lng": -74.3,
+      "parties": [],
+      "fatalities": "1.9K+",
+      "displaced": null,
+      "status": "ongoing",
+      "type": "intrastate",
+      "source": "https://en.wikipedia.org/wiki/Colombian_conflict",
       "_auto": true
     },
     {
@@ -381,36 +411,6 @@
       "type": "intrastate",
       "source": "https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021–present)",
       "_wikiTitle": "Myanmar conflict"
-    },
-    {
-      "id": "insurgencies-in-pakistan",
-      "name": "Insurgencies in Pakistan",
-      "start": "1948-01-01",
-      "region": "Asia",
-      "lat": null,
-      "lng": null,
-      "parties": [],
-      "fatalities": "2K+",
-      "displaced": null,
-      "status": "ongoing",
-      "type": "intrastate",
-      "source": "https://en.wikipedia.org/wiki/Terrorism_in_Pakistan",
-      "_auto": true
-    },
-    {
-      "id": "colombian-conflict",
-      "name": "Colombian conflict",
-      "start": "1964-01-01",
-      "region": "Americas",
-      "lat": 4.57,
-      "lng": -74.3,
-      "parties": [],
-      "fatalities": "2K+",
-      "displaced": null,
-      "status": "ongoing",
-      "type": "intrastate",
-      "source": "https://en.wikipedia.org/wiki/Colombian_conflict",
-      "_auto": true
     }
   ]
 }
